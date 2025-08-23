@@ -1,0 +1,17 @@
+python-dotenv
+numpy
+torch
+accelerate
+transformers
+groq
+pillow 
+tqdm 
+requests
+diffusers
+torchvision
+langchain
+langchain_core
+langchain_groq
+wikipedia
+langchain_community
+gradio
